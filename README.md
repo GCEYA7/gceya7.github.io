@@ -12,7 +12,7 @@
 
 ### About
 
-I take things apart to see how they work -- that curiosity is what led me to Computer Science. I'm a second-year
+I like to take things apart , that curiosity is what led me to Computer Science. I'm a second-year
 student at the **University of the Western Cape**, and outside of class I design in Figma and build real websites
 for real businesses: from the first wireframe to a fully deployed, live site.
 
